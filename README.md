@@ -1,5 +1,7 @@
 # Life Design Blueprint Skill
 
+English | [中文](README.zh-CN.md)
+
 A Codex / agent skill for multi-turn life-design conversations.
 
 This skill applies Stanford d.school-style life design, Odyssey Planning from *Designing Your Life*, flow theory, and positive psychology. It helps users treat their current life as a design project: something that can be reframed, prototyped, tested cheaply, and iterated over time.
