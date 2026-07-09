@@ -1,50 +1,57 @@
 # Life Design Blueprint Skill
 
-一个用于多轮人生设计访谈的 Codex / agent skill。
+A Codex / agent skill for multi-turn life-design conversations.
 
-它将斯坦福 d.school 的人生设计方法、《斯坦福大学人生设计课》中的 Odyssey Plan 思路、心流理论和积极心理学结合起来，帮助用户：
+This skill applies Stanford d.school-style life design, Odyssey Planning from *Designing Your Life*, flow theory, and positive psychology. It helps users treat their current life as a design project: something that can be reframed, prototyped, tested cheaply, and iterated over time.
 
-- 看清当前健康、工作、娱乐、爱四个仪表盘的状态
-- 区分无法直接解决的重力问题和可动手设计的真问题
-- 提炼工作观、人生观、心流与能量地图
-- 生成三个平等的五年人生版本
-- 落到低成本原型行动和《个人人生设计蓝图》
+## What It Helps With
+
+- Assessing four life dashboards: health, work, play, and love
+- Separating gravity problems from designable problems
+- Clarifying workview, lifeview, flow moments, and energy patterns
+- Identifying anchors, stuck assumptions, and avoidance loops
+- Generating three equally valid five-year Odyssey Plans
+- Turning life direction into low-cost prototype actions
+- Producing a warm, incisive Personal Life Design Blueprint
 
 ## Install
 
-安装到支持 Skills CLI 的 agent：
+Install with the Skills CLI:
 
 ```bash
 npx skills add YOUR_GITHUB_USERNAME/life-design-blueprint-skill --skill life-design-blueprint -g
 ```
 
-只安装到 Codex：
+Install for Codex only:
 
 ```bash
 npx skills add YOUR_GITHUB_USERNAME/life-design-blueprint-skill --skill life-design-blueprint -g -a codex
 ```
 
-安装后可以这样调用：
+## Usage
+
+After installation, invoke the skill explicitly:
 
 ```text
 Use $life-design-blueprint to guide me through a life design conversation.
 ```
 
-中文使用示例：
+Example for a Chinese-language session:
 
 ```text
-使用 $life-design-blueprint 帮我做一次人生设计访谈，并最后产出《个人人生设计蓝图》。
+Use $life-design-blueprint in Chinese to guide me through a life design interview and produce my personal blueprint.
 ```
 
-## Skill
+The skill is intentionally conversational. It asks one focused question at a time, reflects briefly on the user's answer, then continues. It should not rush into a final report until enough material has been gathered.
+
+## Skill Details
 
 - Skill name: `life-design-blueprint`
-- Path: `skills/life-design-blueprint/SKILL.md`
-- Language: Chinese by default when the user writes in Chinese
+- Skill path: `skills/life-design-blueprint/SKILL.md`
+- Default language behavior: respond in Chinese when the user writes in Chinese
+- Output: a Personal Life Design Blueprint after a multi-turn interview
 
-## Publishing Notes
-
-This repository is structured for skills.sh indexing:
+## Repository Structure
 
 ```text
 skills.sh.json
@@ -52,7 +59,19 @@ skills/life-design-blueprint/SKILL.md
 skills/life-design-blueprint/agents/openai.yaml
 ```
 
-According to skills.sh docs, `skills.sh.json` controls the repository page display only. It does not affect CLI installation or the content of `SKILL.md`.
+This layout is intended for compatibility with skills.sh indexing and the Skills CLI.
+
+## Publishing Notes
+
+`skills.sh.json` controls how the repository is displayed on skills.sh. It does not affect CLI installation or the content of the skill itself.
+
+After publishing this repository to GitHub, users can install it with:
+
+```bash
+npx skills add OWNER/REPO --skill life-design-blueprint -g
+```
+
+Replace `OWNER/REPO` with the actual GitHub repository path.
 
 ## License
 
