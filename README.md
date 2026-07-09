@@ -19,13 +19,13 @@ This skill applies Stanford d.school-style life design, Odyssey Planning from *D
 Install with the Skills CLI:
 
 ```bash
-npx skills add YOUR_GITHUB_USERNAME/life-design-blueprint-skill --skill life-design-blueprint -g
+npx skills add linshaolie/life-design-blueprint-skill --skill life-design-blueprint -g
 ```
 
 Install for Codex only:
 
 ```bash
-npx skills add YOUR_GITHUB_USERNAME/life-design-blueprint-skill --skill life-design-blueprint -g -a codex
+npx skills add linshaolie/life-design-blueprint-skill --skill life-design-blueprint -g -a codex
 ```
 
 ## Usage
@@ -68,10 +68,8 @@ This layout is intended for compatibility with skills.sh indexing and the Skills
 After publishing this repository to GitHub, users can install it with:
 
 ```bash
-npx skills add OWNER/REPO --skill life-design-blueprint -g
+npx skills add linshaolie/life-design-blueprint-skill --skill life-design-blueprint -g
 ```
-
-Replace `OWNER/REPO` with the actual GitHub repository path.
 
 ## License
 
