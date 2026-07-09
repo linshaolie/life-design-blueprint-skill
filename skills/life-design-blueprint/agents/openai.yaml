@@ -1,0 +1,4 @@
+interface:
+  display_name: "人生设计蓝图"
+  short_description: "Guides rigorous life-design conversations into actionable prototypes."
+  default_prompt: "Use $life-design-blueprint to guide me through a warm, rigorous life-design conversation and produce my personal blueprint."
